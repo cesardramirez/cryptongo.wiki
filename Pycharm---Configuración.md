@@ -1,4 +1,4 @@
-Configuración de ejecución para permitir el debug.
+Configuración de ejecución para permitir la ejecución y el debug.
 
 ### App Flask
 ![Pycharm - Flask - Configuración](https://raw.githubusercontent.com/cesardramirez/cryptongo/master/wiki/pycharm_flask.png)
