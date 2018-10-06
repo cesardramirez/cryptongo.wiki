@@ -14,3 +14,8 @@ A continuación se explicará cómo configurar el acceso remoto a los contenedor
 
     Al terminar dar clic en `Next`  <br>
     **Nota:** Si aparece el mensaje _Connection to root@localhost:100 failed: connection is closed by foreign host_ indica que el archivo _Dockefile_ sólo debe estar la definición del ingreso por SSH, por lo cuál se debe comentar la línea `command: /bin/sh -c "python3 main.py"` para el servicio **agent** del archivo _docker-compose.yml_
+5. Se define el interprete y la sincronización de carpetas con los siguientes valores:
+    >Interpreter: /usr/bin/python3  <br>
+    >Sync folders: <br>
+    >  Local Path: /home/desarrollo/Documents/cryptongo
+    >  Remote Path: /opt/app
