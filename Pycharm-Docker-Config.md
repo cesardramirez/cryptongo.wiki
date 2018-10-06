@@ -1,4 +1,4 @@
-A continuación se explicará cómo configurar el acceso remoto a los contenedores por medio de SSH para correr y realizar debug en la aplicación.
+A continuación se explicará cómo configurar el acceso remoto a los contenedores de Docker por medio de SSH para correr y realizar debug en la aplicación.
 
 ### App Python
 #### Project Interpreter
