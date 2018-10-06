@@ -25,6 +25,8 @@ A continuación se explicará cómo configurar el acceso remoto a los contenedor
     >  **_Remote Path:_** /opt/app  <br>
     > **[unchecked]** Automatically upload Project files to the server
 
+    ![Pycharm - SSH Interpreter](https://github.com/cesardramirez/cryptongo/wiki/img/pycharm_ssh_interpreter.png)
+
 #### Run/Debug Configurations
 1. Clic en el botón **más** (o Alt + Insert) para añadir una nueva configuración y se selecciona la opción de Python.
 2. En la pestaña _Configuration_ se definen las siguientes variables:
@@ -40,3 +42,5 @@ A continuación se explicará cómo configurar el acceso remoto a los contenedor
    >**Path:** /home/desarrollo/Documents/cryptongo/.env  <br>
 
    **Nota:** Para poder visualizar el archivo _.env_ se debe dar clic en ojo _(Show hidden Files and Directories)_.
+
+   ![Pycharm - Python - Docker](https://github.com/cesardramirez/cryptongo/wiki/img/pycharm_python_docker.png)
