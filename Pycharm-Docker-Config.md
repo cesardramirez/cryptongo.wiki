@@ -39,7 +39,7 @@ A continuación se explicará cómo configurar el acceso remoto a los contenedor
 3. Ingresar a `File > Settings > Plugins` , buscar **Env File** e instalarlo. Solicitará reiniciar el IDE.
 4. En la pestaña _EnvFile_ se definen las siguientes variables:
 
-   >**Path:** /home/desarrollo/Documents/cryptongo/.env  <br>
+   >**Path:** /home/desarrollo/Documents/development/cryptongo/.env  <br>
 
    **Nota:** Para poder visualizar el archivo _.env_ se debe dar clic en ojo _(Show hidden Files and Directories)_.
 
