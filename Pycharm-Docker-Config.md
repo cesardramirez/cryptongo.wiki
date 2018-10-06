@@ -1,21 +1,32 @@
 A continuación se explicará cómo configurar el acceso remoto a los contenedores por medio de SSH para correr y realizar debug en la aplicación.
 
 ### App Python
+#### Project Interpreter
 1. Ingresar a `File > Settings > Project: cryptongo > Project Interpreter` , dar clic en el engranaje y luego en `Add...`
 2. Se selecciona al lado izquierdo la opción `SSH Interpreter`
 3. Se selecciona la opción `New server configuration` con los siguientes valores:
-    >Host: localhost <br>
-    >Port: 100   _(puerto asignado en las variables de entorno .env)_  <br>
-    >Username: root
+    >**Host:** localhost <br>
+    >**Port:** 100   _(puerto asignado en el archivo .env)_  <br>
+    >**Username:** root
   
     Al terminar dar clic en `Next`
 4. Para la autenticación se selecciona la opción `Key pair (OpenSSH or PuTTY)` con los siguientes valores:
-    >Private key file: /home/desarrollo/.ssh/id_rsa
+    >**Private key file:** /home/desarrollo/.ssh/id_rsa
 
     Al terminar dar clic en `Next`  <br>
     **Nota:** Si aparece el mensaje _Connection to root@localhost:100 failed: connection is closed by foreign host_ indica que el archivo _Dockefile_ sólo debe estar la definición del ingreso por SSH, por lo cuál se debe comentar la línea `command: /bin/sh -c "python3 main.py"` para el servicio **agent** del archivo _docker-compose.yml_
 5. Se define el interprete y la sincronización de carpetas con los siguientes valores:
-    >Interpreter: /usr/bin/python3  <br>
-    >Sync folders: <br>
-    >  Local Path: /home/desarrollo/Documents/cryptongo
-    >  Remote Path: /opt/app
+    >**Interpreter:** /usr/bin/python3  <br>
+    >**Sync folders:** <br>
+    >  **_Local Path:_** /home/desarrollo/Documents/cryptongo  <br>
+    >  **_Remote Path:_** /opt/app  <br>
+    > **[unchecked]** Automatically upload Project files to the server
+
+#### Run/Debug Configurations
+1. Clic en el botón **+** (o Alt + Insert) para añadir una nueva configuración y se selecciona la opción de Python.
+2. Se definen las siguientes variables:
+    >**Name:** Cryptongo  <br>
+    >**Script path:** /home/desarrollo/Documents/cryptongo/agent/main.py  <br>
+    >**Python interpreter:** Cryptongo Agent (sftp://root@localhost:100/usr/bin/python3)  <br>
+    >**Working directory:** /opt/app
+    >**Path mappings:** /home/desarrollo/Documents/cryptongo/agent=/opt/app
