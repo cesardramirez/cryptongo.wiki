@@ -1,8 +1,8 @@
 ## GET
-![Postman - GET](https://raw.githubusercontent.com/cesardramirez/cryptongo/master/wiki/postman_get.png)
+![Postman - GET](https://github.com/cesardramirez/cryptongo/wiki/img/postman_get.png)
 
 ## DELETE
-![Postman - DELETE](https://raw.githubusercontent.com/cesardramirez/cryptongo/master/wiki/postman_delete.png)
+![Postman - DELETE](https://github.com/cesardramirez/cryptongo/wiki/img/postman_delete.png)
 
 ## POST
-![Postman - POST](https://raw.githubusercontent.com/cesardramirez/cryptongo/master/wiki/postman_post.png)
+![Postman - POST](https://github.com/cesardramirez/cryptongo/wiki/img/postman_post.png)
