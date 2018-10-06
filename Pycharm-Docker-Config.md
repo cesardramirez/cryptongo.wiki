@@ -26,7 +26,7 @@ A continuación se explicará cómo configurar el acceso remoto a los contenedor
     > **[unchecked]** Automatically upload Project files to the server
 
 #### Run/Debug Configurations
-1. Clic en el botón **+** (o Alt + Insert) para añadir una nueva configuración y se selecciona la opción de Python.
+1. Clic en el botón **más** (o Alt + Insert) para añadir una nueva configuración y se selecciona la opción de Python.
 2. En la pestaña _Configuration_ se definen las siguientes variables:
 
     >**Name:** Cryptongo  <br>
