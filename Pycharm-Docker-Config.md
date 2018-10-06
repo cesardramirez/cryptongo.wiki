@@ -27,10 +27,14 @@ A continuación se explicará cómo configurar el acceso remoto a los contenedor
 
 #### Run/Debug Configurations
 1. Clic en el botón **+** (o Alt + Insert) para añadir una nueva configuración y se selecciona la opción de Python.
-2. Se definen las siguientes variables:
+2. En la pestaña _Configuration_ se definen las siguientes variables:
 
     >**Name:** Cryptongo  <br>
     >**Script path:** /home/desarrollo/Documents/cryptongo/agent/main.py  <br>
     >**Python interpreter:** Cryptongo Agent (sftp://root@localhost:100/usr/bin/python3)  <br>
     >**Working directory:** /opt/app
     >**Path mappings:** /home/desarrollo/Documents/cryptongo/agent=/opt/app
+3. Ingresar a `File > Settings > Plugins` , buscar **Env File** e instalarlo. Solicitará reiniciar el IDE.
+4. En la pestaña _EnvFile_ se definen las siguientes variables:
+
+   >**Path:** /home/desarrollo/Documents/cryptongo/.env
