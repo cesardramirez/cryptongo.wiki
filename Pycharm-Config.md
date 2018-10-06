@@ -1,4 +1,4 @@
-Configuración para permitir la ejecución y el debug del proyecto.
+Configuración para permitir la ejecución y el debug del proyecto (con un entorno virtual).
 
 ### App Flask
 ![Pycharm - Flask - Configuración](https://github.com/cesardramirez/cryptongo/wiki/img/pycharm_flask_venv.png)
