@@ -1,10 +1,10 @@
 Configuración para permitir la ejecución y el debug del proyecto.
 
 ### App Flask
-![Pycharm - Flask - Configuración](https://raw.githubusercontent.com/cesardramirez/cryptongo/master/wiki/pycharm_flask.png)
+![Pycharm - Flask - Configuración](https://github.com/cesardramirez/cryptongo/wiki/img/pycharm_flask_venv.png)
 
 ### App Python
-![Pycharm - Python - Configuración](https://raw.githubusercontent.com/cesardramirez/cryptongo/master/wiki/pycharm_python.png)
+![Pycharm - Python - Configuración](https://github.com/cesardramirez/cryptongo/wiki/img/pycharm_python_venv.png)
 
 ### Python Prompt Debug
-![Python Prompt Debug](https://raw.githubusercontent.com/cesardramirez/cryptongo/master/wiki/console_python_debugger.png)
+![Python Prompt Debug](https://github.com/cesardramirez/cryptongo/wiki/img/console_python_debugger.png)
