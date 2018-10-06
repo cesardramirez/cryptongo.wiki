@@ -25,7 +25,7 @@ A continuación se explicará cómo configurar el acceso remoto a los contenedor
     >  **_Remote Path:_** /opt/app  <br>
     > **[unchecked]** Automatically upload Project files to the server
 
-    ![Pycharm - SSH Interpreter](https://github.com/cesardramirez/cryptongo/wiki/img/pycharm_ssh_interpreter.png)
+    ![Pycharm - SSH Interpreter](https://github.com/cesardramirez/cryptongo/wiki/img/pycharm_ssh_interpreter_agent.png)
 
 #### Run/Debug Configurations
 1. Clic en el botón **más** (o Alt + Insert) para añadir una nueva configuración y se selecciona la opción de **Python**.
@@ -70,7 +70,7 @@ A continuación se explicará cómo configurar el acceso remoto a los contenedor
     >  **_Remote Path:_** /opt/app  <br>
     > **[unchecked]** Automatically upload Project files to the server
 
-    ![Pycharm - SSH Interpreter](https://github.com/cesardramirez/cryptongo/wiki/img/pycharm_ssh_interpreter_agent.png)
+    ![Pycharm - SSH Interpreter](https://github.com/cesardramirez/cryptongo/wiki/img/pycharm_ssh_interpreter_api.png)
 
 #### Run/Debug Configurations
 1. Clic en el botón **más** (o Alt + Insert) para añadir una nueva configuración y se selecciona la opción de **Flask**.
