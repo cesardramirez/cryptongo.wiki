@@ -1,1 +1,3 @@
-* [Pycharm - Configuración](https://github.com/cesardramirez/cryptongo/wiki/Pycharm-Config)
+* [Pycharm - Configuración - Entorno Virtual](https://github.com/cesardramirez/cryptongo/wiki/Pycharm-Config)
+* [Pycharm - Configuración - Docker](https://github.com/cesardramirez/cryptongo/wiki/Pycharm-Docker-Config)
+* [Postman - Métodos Http](https://github.com/cesardramirez/cryptongo/wiki/Postman)
